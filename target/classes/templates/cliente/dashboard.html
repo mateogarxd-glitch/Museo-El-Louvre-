@@ -27,7 +27,7 @@
                     <p class="text-muted small mb-2">Fecha: <span th:text="${exp.fecha}">Fecha</span></p>
                     <p class="card-text text-muted small flex-grow-1" th:text="${#strings.abbreviate(exp.descripcion, 100)}">Descripción</p>
                     <div class="d-flex justify-content-between align-items-center mt-3 pt-2 border-top">
-                        <span class="fw-bold fs-5">$<span th:text="${exp.precio}">0.00</span></span>
+                        <span class="fw-bold fs-5">€<span th:text="${exp.precio}">0.00</span></span>
                         <a th:href="@{'/cliente/comprar/' + ${exp.id}}" class="btn btn-warning btn-sm fw-semibold">Comprar Entradas</a>
                     </div>
                 </div>

@@ -38,13 +38,13 @@
                         <tr th:each="det : ${item.detalles}">
                             <td th:text="${det.titulo}">Título</td>
                             <td class="text-center" th:text="${det.cantidad}">1</td>
-                            <td class="text-end">$<span th:text="${det.precioUnitario}">0.00</span></td>
-                            <td class="text-end fw-semibold">$<span th:text="${det.precioUnitario * det.cantidad}">0.00</span></td>
+                            <td class="text-end">€<span th:text="${det.precioUnitario}">0.00</span></td>
+                            <td class="text-end fw-semibold">€<span th:text="${det.precioUnitario * det.cantidad}">0.00</span></td>
                         </tr>
                     </tbody>
                 </table>
             </div>
-            <div class="text-end fw-bold fs-5">Total Pagado: $<span th:text="${item.compra.total}">0.00</span></div>
+            <div class="text-end fw-bold fs-5">Total Pagado: €<span th:text="${item.compra.total}">0.00</span></div>
         </div>
     </div>
 </main>

@@ -25,7 +25,7 @@ public class FormExposicion {
     private LocalDate fecha;
 
     @NotBlank(message = "Selecciona una imagen")
-    @Pattern(regexp = "^(gioconda|victoria|esfinge|noche estrellada)$", message = "Imagen no válida")
+    @Pattern(regexp = "^(gioconda|victoria|esfinge)$", message = "Imagen no válida")
     private String imagen;
 
     @NotNull(message = "El precio es obligatorio")

@@ -29,7 +29,7 @@
                         <td class="fw-semibold" th:text="${exp.nombre}">Nombre</td>
                         <td th:text="${exp.categoria}">Categoría</td>
                         <td th:text="${exp.fecha}">Fecha</td>
-                        <td>$<span th:text="${exp.precio}">0.00</span></td>
+                        <td>€<span th:text="${exp.precio}">0.00</span></td>
                         <td>
                             <span th:if="${exp.disponible}" class="badge bg-success">Disponible</span>
                             <span th:unless="${exp.disponible}" class="badge bg-secondary">No disponible</span>
